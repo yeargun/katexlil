@@ -1,24 +1,24 @@
 {
   "compiler": {
-    "baseRevision": "f7d29bd9",
-    "binarySha256": "8ff44fabb92c949e68240ce6541038fd52e2f3c04d1a9ac470031e4238541c3a",
-    "hasLocalSourceChanges": true
+    "baseRevision": "3cbdfd53",
+    "binarySha256": "53867299fb54d3d46cfeea0889b202050dac90f85224ed821031d048285465a1",
+    "hasLocalSourceChanges": false
   },
   "machine": {
-    "cpu": "AMD EPYC 7763 64-Core Processor",
-    "logicalCpus": 8,
-    "memoryGiB": 15.6,
-    "os": "Linux-7.0.0-1014-azure-x86_64-with-glibc2.39",
-    "node": "v20.19.0"
+    "cpu": "Apple M3 Pro",
+    "logicalCpus": 12,
+    "memoryGiB": 18,
+    "os": "darwin-27.2.0-arm64",
+    "node": "v26.13.0"
   },
   "lilscript": [
     {
       "library": "katexlil",
       "objective": "raw",
       "command": [
-        "/home/azureuser/lilscript-rebuild-reports/2026-10-03-pages/bin/lilscript",
+        "/Users/yeargun/lilscript/target/release/lilscript",
         "--config",
-        "/home/azureuser/lilscript-rebuild-reports/2026-10-03-pages/configs/katexlil-raw.toml",
+        "/var/folders/vf/53n3jwf51hn88prktllrbjcc0000gn/T/lil-fleet-katexlil-i6uCO9/lilscript-raw.toml",
         "--target",
         "js-module",
         "--mode",
@@ -26,29 +26,31 @@
         "--jobs",
         "1",
         "--out-dir",
-        "/home/azureuser/lilscript-rebuild-reports/2026-10-03-pages/artifacts/katexlil/raw",
+        "/var/folders/vf/53n3jwf51hn88prktllrbjcc0000gn/T/lil-fleet-katexlil-i6uCO9/out-compat-raw",
         "--explain",
         "json",
         "--cache",
         "off",
         "--logical-work",
-        "2000000000"
+        "16000000000"
       ],
-      "wallSeconds": 10.284476842000004,
+      "wallSeconds": 69.934238959,
       "returncode": 0,
-      "compilerSha256": "8ff44fabb92c949e68240ce6541038fd52e2f3c04d1a9ac470031e4238541c3a",
-      "configSha256": "a4523c5d6b834c62e055d908e76469c7e256e1506b2140d8bc44ca8047d0da94",
-      "measuredAt": "2026-10-02T22:52:30.447897+00:00",
-      "outputSha256": "d37d881e88a02cde464f17f8a93bac9118ffc8b97abc9360267fa3af925072aa",
-      "raw": 248998
+      "compilerSha256": "53867299fb54d3d46cfeea0889b202050dac90f85224ed821031d048285465a1",
+      "configSha256": "842e7dd89c49e2bcee03dfeed2ebecb0735fc0dc52714d298c378be6a7dd4684",
+      "measuredAt": "2026-11-28T11:25:43.737Z",
+      "outputSha256": "2a2900016c5fd5c3671d18ad6296152ddff60d8104a8f0f42f64a293299813dd",
+      "raw": 247701,
+      "gzip9": 73939,
+      "brotli11": 61247
     },
     {
       "library": "katexlil",
       "objective": "gzip",
       "command": [
-        "/home/azureuser/lilscript-rebuild-reports/2026-10-03-pages/bin/lilscript",
+        "/Users/yeargun/lilscript/target/release/lilscript",
         "--config",
-        "/home/azureuser/lilscript-rebuild-reports/2026-10-03-pages/configs/katexlil-gzip.toml",
+        "/var/folders/vf/53n3jwf51hn88prktllrbjcc0000gn/T/lil-fleet-katexlil-i6uCO9/lilscript-gzip.toml",
         "--target",
         "js-module",
         "--mode",
@@ -56,29 +58,31 @@
         "--jobs",
         "1",
         "--out-dir",
-        "/home/azureuser/lilscript-rebuild-reports/2026-10-03-pages/artifacts/katexlil/gzip",
+        "/var/folders/vf/53n3jwf51hn88prktllrbjcc0000gn/T/lil-fleet-katexlil-i6uCO9/out-compat-gzip",
         "--explain",
         "json",
         "--cache",
         "off",
         "--logical-work",
-        "2000000000"
+        "16000000000"
       ],
-      "wallSeconds": 6.727917699001409,
+      "wallSeconds": 30.425668,
       "returncode": 0,
-      "compilerSha256": "8ff44fabb92c949e68240ce6541038fd52e2f3c04d1a9ac470031e4238541c3a",
-      "configSha256": "a721eb2069d80ad5298ae23ca5919992cb2101c1e3139ca8b1f2147fadf934b2",
-      "measuredAt": "2026-10-02T22:52:37.194145+00:00",
-      "outputSha256": "20c07b783655d9255b5c3094009bd14cc0817f919f0909ad790af73e8734db39",
-      "raw": 247084
+      "compilerSha256": "53867299fb54d3d46cfeea0889b202050dac90f85224ed821031d048285465a1",
+      "configSha256": "babfe1b487729dd01dcaba140d4cf479791fc75966bedc9e25096e30fb00b295",
+      "measuredAt": "2026-11-28T11:25:43.737Z",
+      "outputSha256": "7b4b5e1c0a9f3cb9dc58db1fe06617e85c3890c4c3ba7f2435afdd13cf7533ce",
+      "raw": 246563,
+      "gzip9": 73582,
+      "brotli11": 61190
     },
     {
       "library": "katexlil",
       "objective": "brotli",
       "command": [
-        "/home/azureuser/lilscript-rebuild-reports/2026-10-03-pages/bin/lilscript",
+        "/Users/yeargun/lilscript/target/release/lilscript",
         "--config",
-        "/home/azureuser/lilscript-rebuild-reports/2026-10-03-pages/configs/katexlil-brotli.toml",
+        "/var/folders/vf/53n3jwf51hn88prktllrbjcc0000gn/T/lil-fleet-katexlil-i6uCO9/lilscript-brotli.toml",
         "--target",
         "js-module",
         "--mode",
@@ -86,21 +90,23 @@
         "--jobs",
         "1",
         "--out-dir",
-        "/home/azureuser/lilscript-rebuild-reports/2026-10-03-pages/artifacts/katexlil/brotli",
+        "/var/folders/vf/53n3jwf51hn88prktllrbjcc0000gn/T/lil-fleet-katexlil-i6uCO9/out-compat-brotli",
         "--explain",
         "json",
         "--cache",
         "off",
         "--logical-work",
-        "2000000000"
+        "16000000000"
       ],
-      "wallSeconds": 13.640713729000709,
+      "wallSeconds": 177.45765849999998,
       "returncode": 0,
-      "compilerSha256": "8ff44fabb92c949e68240ce6541038fd52e2f3c04d1a9ac470031e4238541c3a",
-      "configSha256": "df8df4e26e8d8c57e85fd62b5b207320f5ba8ac54ebedb46013ac7cf5949a015",
-      "measuredAt": "2026-10-02T22:52:50.851157+00:00",
-      "outputSha256": "0ed7293db4e0e9018b4b31e971014ff650c596dd26f092e6331479bc3f4e7cbe",
-      "raw": 246730
+      "compilerSha256": "53867299fb54d3d46cfeea0889b202050dac90f85224ed821031d048285465a1",
+      "configSha256": "dd710c20219b7ea20c0909d031e6b025be6c502dc2dbd761b66977f0d0d93e37",
+      "measuredAt": "2026-11-28T11:25:43.737Z",
+      "outputSha256": "d9d76423e6dc68aeafc75274c8e599181d67e0942e4874ec00ff6a95e06e7947",
+      "raw": 246638,
+      "gzip9": 73650,
+      "brotli11": 61250
     }
   ],
   "upstream": {
